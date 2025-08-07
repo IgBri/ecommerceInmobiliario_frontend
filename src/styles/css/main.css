@@ -1,0 +1,46 @@
+.containerHeader {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.containerHeader .container {
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+}
+.containerHeader .container .containerLogo {
+  /*border: 2px solid black;*/
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.containerHeader .container .containerLogo p {
+  width: 75%;
+  border: 3px outset brown;
+  border-radius: 15px;
+}
+.containerHeader .container .containerNavbar {
+  border: 3px outset brown;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 100%;
+}
+.containerHeader .container .containerSession {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+}
+.containerHeader .c1 {
+  width: 30%;
+}
+.containerHeader .c2 {
+  width: 100%;
+}
+.containerHeader .c3 {
+  width: 30%;
+}
+
+/*# sourceMappingURL=main.css.map */
